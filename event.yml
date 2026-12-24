@@ -1,0 +1,381 @@
+event_name: Pothloe Test CFT
+front_page_md: |
+  # Pothloe TEST CTF
+  
+  ::countdown
+  ::
+  
+  [Discord](https://discord.gg/5VuaVn6gz2) - IRC (onsite only) #pothloe on <a href="https://hackint.org/">hackint</a>
+  
+  Infra sponsored by [goo.gle/ctfsponsorship](https://goo.gle/ctfsponsorship)
+rules_md: |
+      [English Version](#english-version)
+      
+      ## Pothloe-CTF-Regelwerk
+      
+      ### Präambel
+
+      In dem Bestreben, im Rahmen des Congress einen fairen, lehrreichen und für alle Beteiligten gewinnbringenden Wettbewerb auf dem Gebiet der Informationssicherheit zu gewährleisten,
+      
+      in der Überzeugung, dass der Wert eines Capture-the-Flag-Wettbewerbs im eigenständigen Erkenntnisgewinn der Teilnehmenden liegt,
+      
+      in dem Willen, die Teilnahme am „Pothloe CTF“ sowohl vor Ort als auch aus der Ferne zu ermöglichen,
+      
+      und im Bewusstsein, dass ein solcher Wettbewerb nur auf der Grundlage redlichen Verhaltens, gegenseitigen Vertrauens und der Achtung fremder Leistungen gelingen kann,
+      
+      erlässt das Organisationsteam das folgende Regelwerk:
+      
+      ### Abschnitt 1: Allgemeine Vorschriften
+      
+      #### § 1 Begriffsbestimmungen
+      
+      Im Sinne dieses Regelwerks bezeichnet der Ausdruck
+      
+      1. „CTF“ den Wettbewerb „Pothloe CTF“,
+      2. „Congress“ den 40. Chaos Communication Congress (40C3), der unter dem Motto „Model Citizens“ vom 27. bis 30. Dezember 2026 in Hamburg stattfindet und in dessen Rahmen das CTF durchgeführt wird,
+      3. „Organisationsteam“ die Gesamtheit der mit der Durchführung des CTF betrauten Personen,
+      4. „Challenge“ eine im Rahmen des CTF gestellte Aufgabe, durch deren Lösung ein Flag erzielt werden kann,
+      5. „Flag“ eine Zeichenfolge, deren Einreichung die Lösung einer Challenge nachweist,
+      6. „Team“ eine Gruppe von Personen, die gemeinsam am CTF teilnimmt und hierfür angemeldet ist,
+      7. „Vor-Ort-Team“ ein Team, das nach Maßgabe des § 5 Absatz 2 ausschließlich aus Personen besteht, die persönlich am Congress teilnehmen,
+      8. „Remote-Team“ ein Team, das nach Maßgabe des § 5 Absatz 4 am CTF teilnimmt, ohne ein Vor-Ort-Team zu sein.
+      
+      #### § 2 Allgemeine Verhaltenspflichten
+      
+      (1) Die Teilnehmenden haben sich so zu verhalten, wie es der gesunde Menschenverstand gebietet.
+      
+      (2) Untersagt sind Angriffe, die die Verfügbarkeit der CTF-Infrastruktur oder fremder Instanzen beeinträchtigen.
+      
+      (3) Untersagt sind Handlungen, die darauf gerichtet sind, andere Teilnehmende am Lösen von Challenges oder am Erzielen von Flags zu hindern.
+      
+      #### § 2a Unbeabsichtigte Fehler
+      
+      (1) Stoßen Teilnehmende auf einen unbeabsichtigten Fehler (Bug) in einer Challenge oder in der CTF-Infrastruktur, so haben sie diesen dem Organisationsteam unverzüglich zu melden.
+      
+      (2) Flags, die unter Ausnutzung eines unbeabsichtigten Fehlers der CTF-Infrastruktur erzielt wurden, können nach dem Ermessen des Organisationsteams von der Wertung ausgenommen werden.
+      
+      (3) Die Ausnutzung eines unbeabsichtigten Fehlers in einer Challenge selbst ist zulässig; hierdurch erzielte Flags werden gewertet.
+      
+      #### § 2b Netzwerkmitschnitte
+      
+      Teilnehmende werden darauf hingewiesen, dass das Organisationsteam Netzwerkmitschnitte der CTF-Plattform während der Dauer des Congress sowie bis zu einen Monat nach dessen Beendigung speichert und verarbeitet.
+      
+      ### Abschnitt 2: Einreichung von Challenges
+      
+      #### § 3 Einreichungsberechtigung und Einreichungsvoraussetzungen
+      
+      (1) Zur Einreichung von Challenges ist jede Person berechtigt; auf eine Teilnahme am CTF kommt es nicht an.
+      
+      (2) Jeder Einreichung sind beizufügen:
+      
+      1. eine Erläuterung des vorgesehenen Lösungswegs und
+      2. ein funktionsfähiger Demo-Exploit.
+      
+      #### § 4 Entscheidung über die Einreichung; Veröffentlichung
+      
+      (1) Über die Annahme oder Ablehnung einer eingereichten Challenge entscheidet das Organisationsteam nach seinem Ermessen. Ein Anspruch auf Annahme besteht nicht.
+      
+      (2) Angenommene Challenges werden nach Beendigung des Congress als Open Source veröffentlicht. Ausnahmen von Satz 1 sind zulässig; zu diesem Zweck ist das Organisationsteam zu kontaktieren.
+      
+      ### Abschnitt 3: Teilnahme und Preise
+      
+      #### § 5 Teilnahme
+      
+      (1) Zur Teilnahme am CTF sind Vor-Ort-Teams und Remote-Teams berechtigt.
+      
+      (1a) Teilnehmen dürfen nur Musterbürgerinnen und Musterbürger.
+      
+      (2) Ein Vor-Ort-Team darf ausschließlich aus Personen bestehen, die persönlich am Congress teilnehmen. Kann diese Voraussetzung nicht nachgewiesen werden, so kann das Team disqualifiziert werden.
+      
+      (3) Beendet eine Person ihre persönliche Teilnahme am Congress vorzeitig, so hat sie ihre Mitwirkung in einem Vor-Ort-Team unverzüglich einzustellen.
+      
+      (4) Ein Remote-Team darf sowohl aus Personen bestehen, die persönlich am Congress teilnehmen, als auch aus Personen, die nicht persönlich daran teilnehmen.
+      
+      (5) Eine Person darf nicht in mehr als einem Team mitwirken. Ein Team darf nicht mehr als eine Anmeldung vornehmen.
+      
+      (6) Vor-Ort-Teams haben ihre persönliche Anwesenheit am Pothloe-CTF-Desk nachzuweisen. Der Nachweis ist für jedes Mitglied zu erbringen.
+      
+      #### § 6 Voraussetzungen für die Aufnahme in die Abschlusswertung
+      
+      (1) Ein Team wird nur dann in der Abschlusswertung geführt und erhält nur dann Rating-Punkte, wenn es
+      
+      1. eine über Discord erreichbare Kontaktperson benannt hat,
+      2. für alle gelösten Challenges kurze Write-ups oder Lösungscode vorgelegt hat und
+      3. auf Verlangen
+          - a) ein ausführlicheres Write-up zu seinen Lösungen vorlegt oder
+          - b) konkrete Rückfragen beantwortet.
+      
+      (2) Ein Lösungsskript genügt den Anforderungen des Absatzes 1 Nummer 2, wenn es hinreichend nachvollziehbar ist. Der gewählte Lösungsweg ist unerheblich; dies gilt auch, soweit manuelle Arbeitsschritte erforderlich waren.
+      
+      (3) Absatz 1 gilt für den Anspruch von Vor-Ort-Teams auf Preise entsprechend.
+      
+      #### § 7 Preise
+      
+      (1) Preise können nur von Vor-Ort-Teams gewonnen werden.
+      
+      (2) Die Festlegung der Preise erfolgt nach dem Ermessen des Organisationsteams. *[Noch zu regeln.]*
+      
+      ### Abschnitt 4: Unzulässige Hilfestellung
+      
+      #### § 8 Einsatz von KI-Werkzeugen
+      
+      (1) Der Einsatz von Large Language Models (LLMs) und sonstigen KI-Werkzeugen ist untersagt, soweit Absatz 2 nichts anderes bestimmt.
+      
+      (2) Zulässig ist ausschließlich der Einsatz von
+      
+      1. Werkzeugen, die ausschließlich Texte, wie etwa Blogposts, übersetzen, und
+      2. Werkzeugen zur optischen Zeichenerkennung (OCR).
+      
+      (3) Das Verbot nach Absatz 1 gilt auch für KI-generierte Übersichten in Suchmaschinen (z. B. „AI Overviews“). Die Teilnehmenden sollen diese nach Möglichkeit ausblenden, etwa mithilfe von Browser-Erweiterungen.
+      
+      #### § 9 Automatisierte Werkzeuge
+      
+      Automatisierte Exploitation-Werkzeuge, wie etwa SQLmap, dürfen nur eingesetzt werden, wenn die jeweilige Challenge dies ausdrücklich gestattet.
+      
+      #### § 10 Weitergabe von Informationen
+      
+      Die Weitergabe von Flags oder sonstigen Lösungsinformationen an andere Teams ist untersagt.
+      
+      #### § 11 Ausschluss bei Wissensvorsprung
+      
+      (1) Die Autorinnen und Autoren einer Challenge sowie sonstige Personen mit einem unbilligen Wissensvorsprung hinsichtlich dieser Challenge dürfen bei deren Lösung nicht mitwirken. Dies gilt insbesondere für Playtester und für Mitglieder eines Teams, die mit den Einzelheiten der Challenge vertraut sind.
+      
+      (2) Verfügen die übrigen Mitglieder des Teams der Autorinnen und Autoren nicht über einen Wissensvorsprung im Sinne des Absatzes 1, so dürfen sie die Challenge lösen.
+      
+      ---
+      
+      # English Version
+      
+      ## Pothloe CTF Rules
+      
+      ### Preamble
+      
+      Striving to ensure, within the framework of the Congress, a fair, instructive and rewarding competition in the field of information security,
+      
+      convinced that the value of a Capture-the-Flag competition lies in the participants' own independent gain of insight,
+      
+      willing to enable participation in the “Pothloe CTF” both on site and remotely,
+      
+      and mindful that such a competition can only succeed on the basis of honest conduct, mutual trust and respect for the achievements of others,
+      
+      the Organisation Team hereby enacts the following Rules:
+      
+      ### Part 1: General Provisions
+      
+      #### § 1 Definitions
+      
+      For the purposes of these Rules,
+      
+      1. “CTF” means the competition “Pothloe CTF”,
+      2. “Congress” means the 40th Chaos Communication Congress (40C3), held under the motto “Model Citizens” from 27 to 30 December 2026 in Hamburg, within the framework of which the CTF is conducted,
+      3. “Organisation Team” means all persons entrusted with conducting the CTF,
+      4. “Challenge” means a task set within the CTF, the solution of which can yield a Flag,
+      5. “Flag” means a string of characters whose submission proves the solution of a Challenge,
+      6. “Team” means a group of persons that takes part in the CTF together and is registered for that purpose,
+      7. “On-Site Team” means a Team that, in accordance with § 5(2), consists exclusively of persons attending the Congress in person,
+      8. “Remote Team” means a Team that takes part in the CTF in accordance with § 5(4) without being an On-Site Team.
+      
+      #### § 2 General Duties of Conduct
+      
+      (1) Participants shall behave as common sense requires.
+      
+      (2) Attacks that impair the availability of the CTF infrastructure or of third-party instances are prohibited.
+      
+      (3) Acts aimed at preventing other participants from solving Challenges or obtaining Flags are prohibited.
+      
+      #### § 2a Unintended Bugs
+      
+      (1) Participants who come across an unintended bug in a Challenge or in the CTF infrastructure shall report it to the Organisation Team without undue delay.
+      
+      (2) Flags obtained by exploiting an unintended bug in the CTF infrastructure may, at the discretion of the Organisation Team, be excluded from scoring.
+      
+      (3) Exploiting an unintended bug in a Challenge itself is permitted; Flags obtained in this way are scored.
+      
+      #### § 2b Network Captures
+      
+      Participants are notified that the Organisation Team stores and processes network captures of the CTF platform during the Congress and for up to one month after its end.
+      
+      ### Part 2: Submission of Challenges
+      
+      #### § 3 Eligibility and Requirements for Submission
+      
+      (1) Any person is entitled to submit Challenges; participation in the CTF is not required.
+      
+      (2) Each submission shall be accompanied by:
+      
+      1. an explanation of the intended solution path, and
+      2. a working demo exploit.
+      
+      #### § 4 Decision on Submissions; Publication
+      
+      (1) The Organisation Team decides at its discretion whether to accept or reject a submitted Challenge. There is no entitlement to acceptance.
+      
+      (2) Accepted Challenges will be published as open source after the end of the Congress. Exceptions to sentence 1 are permitted; the Organisation Team is to be contacted for this purpose.
+      
+      ### Part 3: Participation and Prizes
+      
+      #### § 5 Participation
+      
+      (1) On-Site Teams and Remote Teams are entitled to take part in the CTF.
+      
+      (1a) Only model citizens (“Musterbürgerinnen und Musterbürger”) may take part.
+      
+      (2) An On-Site Team may consist exclusively of persons attending the Congress in person. If this requirement cannot be demonstrated, the Team may be disqualified.
+      
+      (3) A person who ends their personal attendance at the Congress early shall cease their involvement in an On-Site Team without undue delay.
+      
+      (4) A Remote Team may consist of persons attending the Congress in person as well as persons not attending it in person.
+      
+      (5) A person may not be involved in more than one Team. A Team may not submit more than one registration.
+      
+      (6) On-Site Teams shall prove their personal presence at the Pothloe CTF desk. Proof shall be provided for each member.
+      
+      #### § 6 Requirements for Inclusion in the Final Ranking
+      
+      (1) A Team is included in the final ranking and receives rating points only if it
+      
+      1. has named a contact person reachable via Discord,
+      2. has submitted short write-ups or solution code for all Challenges solved, and
+      3. upon request
+          - a) submits a more detailed write-up of its solutions or
+          - b) answers specific follow-up questions.
+      
+      (2) A solution script satisfies the requirements of paragraph 1, point 2, if it is sufficiently comprehensible. The solution path chosen is irrelevant; this also applies where manual steps were required.
+      
+      (3) Paragraph 1 applies mutatis mutandis to the entitlement of On-Site Teams to prizes.
+      
+      #### § 7 Prizes
+      
+      (1) Only On-Site Teams can win prizes.
+      
+      (2) The prizes are determined at the discretion of the Organisation Team. *[To be regulated.]*
+      
+      ### Part 4: Prohibited Assistance
+      
+      #### § 8 Use of AI Tools
+      
+      (1) The use of large language models (LLMs) and other AI tools is prohibited, unless paragraph 2 provides otherwise.
+      
+      (2) Only the use of the following is permitted:
+      
+      1. tools that exclusively translate texts, such as blog posts, and
+      2. tools for optical character recognition (OCR).
+      
+      (3) The prohibition in paragraph 1 also applies to AI-generated overviews in search engines (e.g. “AI Overviews”). Participants should hide them where possible, for example by using browser extensions.
+      
+      #### § 9 Automated Tools
+      
+      Automated exploitation tools, such as SQLmap, may only be used if the respective Challenge expressly permits it.
+      
+      #### § 10 Sharing of Information
+      
+      Sharing Flags or other solution information with other Teams is prohibited.
+      
+      #### § 11 Exclusion in Case of Informational Advantage
+      
+      (1) The authors of a Challenge and other persons with an undue informational advantage regarding that Challenge may not take part in solving it. This applies in particular to playtesters and to members of a Team who are familiar with the details of the Challenge.
+      
+      (2) If the remaining members of the authors' Team do not have an informational advantage within the meaning of paragraph 1, they may solve the Challenge.
+start_time: 2026-12-24T10:00:00Z
+end_time: 2026-12-27T20:00:00Z
+use_teams: true
+no_llm: true
+#require_approval: true
+writeup_deadline_minutes: 30
+#registration_start_time: 2026-05-08T16:00:00Z
+#registration_end_time: 2026-11-20T10:00:00Z
+
+points_fn: |
+    setPointsFn((challengeMetadata, totalSolves, currentSolveIndex) => {
+      if (challengeMetadata.additional_metadata?.fixed_points !== undefined) {
+        return challengeMetadata.additional_metadata.fixed_points;
+      }
+      const isIntro = challengeMetadata.difficulty === 'intro';
+      const minPoints = 50;
+      const maxPoints = 1000;
+      const E = 2.3;
+
+ 
+      const decayFactor = totalSolves > 1 ? Math.log(totalSolves)**E : 0;
+      const score =
+          maxPoints - (decayFactor * (maxPoints - minPoints)) / 10;
+  
+      return Math.floor(Math.max(minPoints, score));
+    })
+
+categories:
+  pwn:
+    name: pnw
+    color: "#ef4444"
+  crypto:
+    name: cyrpto
+    color: "#14b8a6"
+  web:
+    name: wbe
+    color: "#3b82f6"
+  rev:
+    name: rve
+    color: "#f97316"
+  misc:
+    name: msic
+    color: "#a855f7"
+  jail:
+    name: jial
+    color: "#71717a"
+  golf:
+    name: gofl
+    color: "#ca8a04"
+  zaje:
+    name: zaje
+    color: "#5f27cd"
+  supply-chain:
+    name: gha
+    color: "#828282"
+
+
+difficulties: # estimated difficulties
+  feedback: # hautpeingang{...} aah challs
+    name: intro
+    color: "#0abde3"
+    index: -1
+  intro: # hautpeingang{...} aah challs
+    name: intro
+    color: "#0abde3"
+    index: 0
+  easy:
+    name: easy
+    color: "#22c55e"
+    index: 1
+  medium:
+    name: medium
+    color: "#eab308"
+    index: 2
+  hard:
+    name: hard
+    color: "#ef4444"
+    index: 3
+
+force_signup_bracket: no-scoring
+
+brackets:
+  on-site:
+    name: On-site
+    can_self_enter: false
+    request:
+      method: in_person
+      instructions_md: |
+        For teams attending 40C3. Come to the **Pothloe CTF desk** to get approved.
+  online:
+    name: Online
+    can_self_enter: false
+    require_discord: true
+    request:
+      method: ticket
+      accept_rules: true
+      instructions_md: |
+        For teams with members who aren't at 40C3. We'll answer in your Discord ticket.
+  no-scoring:
+    name: No scoring
+    description: Do not participate in the scoreboard, just see the challenges.
+    can_self_enter: true
+    unscored: true
