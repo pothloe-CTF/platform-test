@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Aaron Dewes
+#
+# SPDX-License-Identifier: Unlicense
+
+services: {}
+
+x-ctf-metadata:
+  name: Test
+  description_md: |
+    Test. `hloe{flag}`
+  difficulty: easy
+  categories:
+    - misc
+  authors:
+    - aaron
+  flag: hloe{flag}
